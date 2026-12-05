@@ -195,6 +195,18 @@
       ]
     },
     {
+      "domain": "cjp.net.in",
+      "url": "https://cjp.net.in",
+      "reason": "Impersonation site actively engaged in: Financial Fraud (selling fake movement merchandise). Avoid visiting to protect credentials and funds.",
+      "risk_level": "Critical",
+      "category": "Financial Fraud (selling fake movement merchandise)",
+      "detected_activities": [
+        "Active DNS resolution pointing to a live IP address",
+        "Active HTTP server responding to secure requests",
+        "Soliciting selling fake movement merchandise"
+      ]
+    },
+    {
       "domain": "cjp.org",
       "url": "https://cjp.org",
       "reason": "Impersonation site actively engaged in: Financial Fraud (soliciting unsolicited movement donations, displaying direct UPI payment links or transaction codes). Avoid visiting to protect credentials and funds.",
@@ -694,6 +706,17 @@
       "detected_activities": [
         "Registered domain with active nameservers",
         "Pre-emptively flagged for visitor safety"
+      ]
+    },
+    {
+      "domain": "cjpsupport.com",
+      "url": "https://cjpsupport.com",
+      "reason": "Active lookalike domain mimicking official CJP channels with live HTTP hosting.",
+      "risk_level": "Critical",
+      "category": "Potential Phishing & Impersonation",
+      "detected_activities": [
+        "Active DNS resolution pointing to a live IP address",
+        "Active HTTP server responding to secure requests"
       ]
     },
     {
